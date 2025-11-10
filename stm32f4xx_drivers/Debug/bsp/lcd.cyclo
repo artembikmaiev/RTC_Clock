@@ -1,0 +1,11 @@
+../bsp/lcd.c:30:6:LCD_Init	1
+../bsp/lcd.c:113:6:LCD_SendCommand	1
+../bsp/lcd.c:142:6:LCD_PrintChar	1
+../bsp/lcd.c:167:6:LCD_DisplayClear	1
+../bsp/lcd.c:190:6:LCD_DisplayReturnHome	1
+../bsp/lcd.c:213:6:LCD_PrintString	2
+../bsp/lcd.c:236:6:LCD_SetCursor	3
+../bsp/lcd.c:269:13:Write4Bits	1
+../bsp/lcd.c:292:13:LCD_Enable	1
+../bsp/lcd.c:315:13:Delay_ms	2
+../bsp/lcd.c:333:13:Delay_us	2
